@@ -1,1 +1,2 @@
-Welcome to the KUE-CHIP2-2byte- wiki!
+KUE-CHIP2用2byte乗算プログラムです。
+詳しいことは「このプログラムについて」を参照。
